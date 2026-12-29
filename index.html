@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dungeonbound</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <!-- GAME TITLE -->
+        <header>
+            <h1>DUNGEONBOUND</h1>
+            <p>An Offline Dungeon Adventure</p>
+        </header>
+
+        <!-- PLAYER STATUS -->
+        <section class="status-panel">
+
+            <div class="stat">
+                <span>HEALTH</span>
+                <div class="health-bar">
+                    <div class="health-fill"></div>
+                </div>
+                <small>100 / 100</small>
+            </div>
+
+            <div class="stat">
+                <span>LEVEL</span>
+                <strong>1</strong>
+            </div>
+
+            <div class="stat">
+                <span>EXPERIENCE</span>
+                <strong>0 XP</strong>
+            </div>
+
+            <div class="stat">
+                <span>GOLD</span>
+                <strong>0 G</strong>
+            </div>
+
+        </section>
+
+        <!-- DUNGEON AREA -->
+        <section class="dungeon-panel">
+
+            <div class="floor-label">
+                DUNGEON FLOOR 1
+            </div>
+
+            <canvas id="game" width="640" height="480">
+                Your browser does not support canvas.
+            </canvas>
+
+        </section>
+
+        <!-- GAME CONTROLS -->
+        <section class="control-panel">
+
+            <h2>ADVENTURER CONTROLS</h2>
+
+            <div class="control-buttons">
+                <button id="attack">ATTACK</button>
+                <button id="inventory">INVENTORY</button>
+                <button id="upgrade">UPGRADE</button>
+            </div>
+
+            <p id="message">
+                Welcome, adventurer. Your journey begins here.
+            </p>
+
+        </section>
+
+        <footer>
+            DUNGEONBOUND &copy; 2026
+        </footer>
+
+    </main>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
